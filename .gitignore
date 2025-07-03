@@ -1,0 +1,66 @@
+# Database Course .gitignore
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Docker volumes
+postgres_data/
+mongodb_data/
+redis_data/
+influxdb_data/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+logs/
+
+# Backup files
+*.bak
+*.backup
+*.sql.backup
+
+# Node modules (if using any JS tools)
+node_modules/
+
+# Python cache (if using any Python tools)
+__pycache__/
+*.pyc
+*.pyo
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Personal notes (encourage students to keep private notes)
+personal-notes/
+my-notes/
+
+# Docker Compose override files (for local customization)
+docker-compose.override.yml
+
+# Database dumps (too large for git)
+*.dump
+*.sql.gz
+*.tar.gz
+
+# Progress tracking (personal to each student)
+progress/personal-progress.md
+progress/individual-notes.md
